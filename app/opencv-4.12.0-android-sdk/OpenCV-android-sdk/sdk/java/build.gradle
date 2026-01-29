@@ -1,0 +1,18 @@
+plugins {
+    id("com.android.library") // 必须是 library 插件
+    id("org.jetbrains.kotlin.android") // 可选，如果 OpenCV 模块用了 Kotlin
+}
+
+android {
+    namespace "org.opencv"
+    compileSdkVersion 36
+    buildToolsVersion "36.1.0"
+
+    defaultConfig {
+        minSdkVersion 24
+        targetSdkVersion 36
+    }
+}
+
+dependencies {
+}

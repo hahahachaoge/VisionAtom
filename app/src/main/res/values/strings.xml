@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">VisionAtom</string>
+    <string name="original_image">原始图片</string>
+    <string name="gray_image">灰度图片</string>
+    <string name="btn_gray_text">转为灰度图</string>
+</resources>
